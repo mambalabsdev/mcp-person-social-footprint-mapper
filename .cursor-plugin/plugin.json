@@ -1,7 +1,7 @@
 {
   "name": "mcp-person-social-footprint-mapper",
   "displayName": "Person Social Footprint Mapper",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "MCP server for Person Social Footprint Mapper. Find a person's public GitHub, Bluesky, personal site, Substack, and X profiles from their name and company domain, with a match confidence per platform. No emails or phones. Runs on Apify. Clay-ready output.",
   "author": {
     "name": "Mamba Labs",
