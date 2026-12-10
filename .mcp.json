@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-person-social-footprint-mapper"
+        "@mambalabsdev/mcp-person-social-footprint-mapper@1.0.2"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
