@@ -6,6 +6,8 @@
 
 An MCP server for the Mamba Labs Person Social Footprint Mapper actor on Apify. Give it a person's full name and the domain of the company they work at. Each run returns one row with that person's public GitHub, Bluesky, personal site, Substack, and X profiles, with a status and a match confidence per platform.
 
+![Person Social Footprint Mapper output sample](docs/screenshots/person-social-footprint-mapper.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
