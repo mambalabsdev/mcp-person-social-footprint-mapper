@@ -21,7 +21,7 @@ An MCP server for the Mamba Labs Person Social Footprint Mapper actor on Apify. 
 
 ## What it does
 
-Find a person's public profiles from a name and a company domain. You get one row per person with the GitHub profile, Bluesky profile, personal website, Substack newsletter, and X profile, each with public follower counts where the platform shows them, a status (`found`, `ambiguous`, `not_found`, `skipped`, `skipped_rate_limit`, `blocked`), and a confidence from 0 to 1.
+Find a person's public profiles from a name and a company domain. You get one row per person with the GitHub profile, Bluesky profile, personal website, Substack newsletter, and X profile, each with public follower counts where the platform shows them, plus the company and account creation date from the matched GitHub profile, a status (`found`, `ambiguous`, `not_found`, `skipped`, `skipped_rate_limit`, `blocked`), and a confidence from 0 to 1.
 
 A profile is `found` only at 0.8 or more, which needs evidence that ties it to the company or to another profile of the same person: a link to the company domain, the company's own team page listing it, the GitHub company field or organization membership, or two profiles that link to each other. A matching name alone is never enough, and a likely match that is not certain comes back `ambiguous` with no handle. No email address or phone number is ever returned, LinkedIn is never opened, and Substack is never read.
 
